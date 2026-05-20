@@ -1,0 +1,37 @@
+{
+  "customer_name": "GlobalPharma Inc.",
+  "countries": [
+    "United States",
+    "Germany"
+  ],
+  "worker_count": 500,
+  "estimated_annual_spend_usd": 100000000,
+  "target_go_live_date": "2026-07-01",
+  "special_requirements": [
+    "Custom invoicing",
+    "VMS integration",
+    "Country-specific payroll calendars"
+  ],
+  "known_risks": [
+    "Missing payroll calendars",
+    "Legal review pending"
+  ],
+  "open_items": [],
+  "solution_components": [
+  "Talent Supply",
+  "Managed Service Provider (MSP)",
+  "Employer of Record (EOR)",
+  "Agent of Record (AOR)"
+],
+"program_scope": "End-to-end workforce program supporting talent supply, MSP coordination, EOR compliance, AOR administration, payroll, invoicing, onboarding, and reporting.",
+"reporting_requirements": [
+  "Current active workers",
+  "Fully onboarded and clear-to-start workers",
+  "Confirmed started workers",
+  "Onboarding status by worker",
+  "Completed onboarding requirements",
+  "Outstanding onboarding requirements",
+  "Assigned work location"
+],
+  "clear_to_start_rule": "A worker should only be marked clear to start after all required onboarding requirements are completed."
+}
